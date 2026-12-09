@@ -1,0 +1,1 @@
+(()=>{const b=document.querySelector('.menu'),n=document.querySelector('.header nav');if(b&&n)b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',String(o));b.textContent=o?'×':'☰'})})();
