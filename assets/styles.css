@@ -10,3 +10,19 @@
 .cards .dark .feature-symbol{width:32px;height:32px;margin:22px 0 16px;display:block}
 .manifesto .manifesto-symbol{display:block;width:42px;height:42px;object-fit:contain;margin:0 auto 22px}
 @media(max-width:540px){.brand-logo{width:148px;max-height:46px}.brand-logo-footer{width:150px}}
+
+/* Product architecture pages and responsive navigation */
+.header nav{gap:clamp(9px,1.2vw,17px);font-size:11px;white-space:nowrap}
+.header nav a{transition:color .18s ease}
+.header nav a:hover{color:#995900}
+.cap-icon{width:30px;height:30px;display:block;margin:0 0 18px;color:#995900;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.capability{position:relative;min-height:205px}
+.cap-number{display:inline-block;color:#995900;font-size:10px;font-weight:800;letter-spacing:.16em;margin-bottom:13px}
+.content .process-list{list-style:none;counter-reset:step;padding:0;margin:28px 0 42px;max-width:850px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.process-list li{display:flex;align-items:center;gap:15px;padding:18px 20px;background:#fff;border:1px solid var(--line);font-size:13px;line-height:1.55;color:var(--ink);max-width:none}
+.process-list li span{flex:0 0 28px;color:#995900;font-size:10px;font-weight:800;letter-spacing:.1em}
+.content>.eyebrow+h2{max-width:900px;font-size:clamp(22px,3vw,30px);line-height:1.45}
+.contactpanel .btn{margin-top:12px}
+@media(max-width:1100px) and (min-width:851px){.header{padding-left:20px;padding-right:20px}.header nav{gap:9px;font-size:10px}.header .contact{padding:10px 11px;font-size:11px}.brand-logo{width:150px}}
+@media(max-width:850px){.header nav{white-space:normal}.header nav.open{display:flex;max-height:calc(100vh - 72px);overflow-y:auto}.content .process-list{grid-template-columns:1fr}}
+@media(max-width:540px){.capability{min-height:unset}.process-list li{padding:15px}}
