@@ -39,5 +39,5 @@ Responsive static website for [corenexora.com](https://corenexora.com).
 - Plain HTML, CSS and JavaScript; no build step or package manager required.
 - Brand palette: saffron `#F59E0B`, charcoal `#171717`, slate `#262626`, neutral surfaces.
 - Typography: Manrope headings and DM Sans body copy.
-- Canonical favicon source: `/assets/brand/nexora-symbol.svg`; the previous legacy PNG favicon references have been removed.
+- Search favicon: official square PNG at `/public/brand/nexora-core/NEXORA_CORE_Brand_Assets/04_DIGITAL/FAVICONS/PNG/favicon-128.png`; web app icons use the official 192px and 512px PNG assets. SVG logos remain in use for on-page branding.
 - Planned capabilities and cross-module workflows are described as architecture intent, not proof that all modules or integrations are live.
