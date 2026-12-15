@@ -1,0 +1,52 @@
+NEXORA CORE — REORGANIZED ASSET INVENTORY
+
+Files: 47
+
+Path	Size (bytes)
+00_SOURCE/MASTERS/ORIGINAL/NEXORA_CORE_master_latest_uploaded.svg	1,355,058
+00_SOURCE/MASTERS/WEB_COMPATIBLE/NEXORA_CORE_master_browser_compatible.svg	106,829
+00_SOURCE/MASTERS/WEB_COMPATIBLE/NEXORA_CORE_master_gradient_compat.svg	107,240
+00_SOURCE/MASTERS/WORKING/NEXORA_CORE_master_corrected.svg	1,355,058
+01_LOGOS/HORIZONTAL/PNG/nexora-core_horizontal_2400px.png	125,665
+01_LOGOS/HORIZONTAL/SVG/nexora-core_horizontal.svg	106,854
+01_LOGOS/PRIMARY/PNG/nexora-core_primary_2400px.png	148,477
+01_LOGOS/PRIMARY/SVG/nexora-core_primary.svg	106,854
+01_LOGOS/STACKED/PNG/nexora-core_stacked_1800px.png	141,714
+01_LOGOS/STACKED/SVG/nexora-core_stacked.svg	43,001
+01_LOGOS/WORDMARK/PNG/nexora-core_wordmark_2000px.png	109,030
+01_LOGOS/WORDMARK/SVG/nexora-core_wordmark.svg	106,854
+02_SYMBOL/PNG/nexora-core_symbol_1024px.png	61,264
+02_SYMBOL/SVG/nexora-core_symbol_black.svg	106,852
+02_SYMBOL/SVG/nexora-core_symbol_full-color.svg	106,852
+02_SYMBOL/SVG/nexora-core_symbol_grayscale.svg	106,852
+02_SYMBOL/SVG/nexora-core_symbol_reverse.svg	106,852
+02_SYMBOL/SVG/nexora-core_symbol_white.svg	106,852
+03_COLOR_VARIANTS/FULL_COLOR/PNG/nexora-core_primary_full-color.png	148,477
+03_COLOR_VARIANTS/FULL_COLOR/SVG/nexora-core_primary_full-color.svg	106,854
+03_COLOR_VARIANTS/GRAYSCALE/PNG/nexora-core_primary_grayscale.png	129,713
+03_COLOR_VARIANTS/GRAYSCALE/SVG/nexora-core_primary_grayscale.svg	106,854
+03_COLOR_VARIANTS/MONOCHROME_BLACK/PNG/nexora-core_primary_black.png	126,145
+03_COLOR_VARIANTS/MONOCHROME_BLACK/SVG/nexora-core_primary_black.svg	106,854
+03_COLOR_VARIANTS/MONOCHROME_WHITE/PNG/nexora-core_primary_white.png	93,838
+03_COLOR_VARIANTS/MONOCHROME_WHITE/SVG/nexora-core_primary_white.svg	106,854
+03_COLOR_VARIANTS/REVERSE/PNG/nexora-core_primary_reverse_white-to-saffron.png	112,503
+03_COLOR_VARIANTS/REVERSE/SVG/nexora-core_primary_reverse_white-to-saffron.svg	106,854
+04_DIGITAL/APP_ICONS/PNG/nexora-core_app-icon_180.png	5,994
+04_DIGITAL/APP_ICONS/PNG/nexora-core_app-icon_192.png	7,068
+04_DIGITAL/APP_ICONS/PNG/nexora-core_app-icon_512.png	20,697
+04_DIGITAL/FAVICONS/PNG/favicon-128.png	6,777
+04_DIGITAL/FAVICONS/PNG/favicon-16.png	701
+04_DIGITAL/FAVICONS/PNG/favicon-256.png	14,865
+04_DIGITAL/FAVICONS/PNG/favicon-32.png	1,458
+04_DIGITAL/FAVICONS/PNG/favicon-48.png	2,248
+04_DIGITAL/FAVICONS/PNG/favicon-64.png	3,135
+04_DIGITAL/FAVICONS/SVG/favicon.svg	106,852
+04_DIGITAL/SOCIAL/PNG/nexora-core_social-avatar.png	17,793
+05_GUIDELINES/SOURCE_ARCHIVE_README.md	2,988
+05_GUIDELINES/brand-usage.md	538
+06_WEB/logo-usage.html	172
+06_WEB/site.webmanifest	448
+07_PREVIEWS/logo-catalogue-preview.png	264,740
+07_PREVIEWS/svg-gradient-compatibility-check.png	179,361
+07_PREVIEWS/svg-render-and-crop-fix-proof.png	176,066
+README.md	3,084
