@@ -1,0 +1,20 @@
+{
+  "name": "NEXORA",
+  "short_name": "NEXORA",
+  "description": "NEXORA — connected business management",
+  "theme_color": "#171717",
+  "background_color": "#f7f7f5",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "/public/brand/nexora-core/NEXORA_CORE_Brand_Assets/04_DIGITAL/APP_ICONS/PNG/nexora-core_app-icon_192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/public/brand/nexora-core/NEXORA_CORE_Brand_Assets/04_DIGITAL/APP_ICONS/PNG/nexora-core_app-icon_512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
