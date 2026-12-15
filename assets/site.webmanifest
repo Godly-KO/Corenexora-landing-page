@@ -7,14 +7,10 @@
   "display": "standalone",
   "icons": [
     {
-      "src": "/public/brand/nexora-core/NEXORA_CORE_Brand_Assets/04_DIGITAL/APP_ICONS/PNG/nexora-core_app-icon_192.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "/public/brand/nexora-core/NEXORA_CORE_Brand_Assets/04_DIGITAL/APP_ICONS/PNG/nexora-core_app-icon_512.png",
-      "sizes": "512x512",
-      "type": "image/png"
+      "src": "/assets/brand/nexora-symbol.svg?v=20261216",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
     }
   ]
 }
